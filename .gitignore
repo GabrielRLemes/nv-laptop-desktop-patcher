@@ -1,0 +1,8 @@
+# saída da compilação (o .exe vai pros Releases, não pro repositório)
+build/
+*.exe
+
+# coisas geradas ao usar o app
+patcher.log
+drivers/
+*_patcher/
