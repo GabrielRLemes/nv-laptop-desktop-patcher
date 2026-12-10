@@ -46,7 +46,7 @@ A parte interessante, de **por que isso dispensa o F7**, está explicada passo a
 
 **Precisa de:** Windows 10 ou 11 64-bit e o [7-Zip](https://www.7-zip.org/) instalado.
 
-1. Baixe o `NV Laptop-Desktop Patcher.exe` na página de [Releases](../../releases).
+1. Baixe o `NV-Laptop-Desktop-Patcher.exe` na página de [Releases](../../releases/latest). O .exe não tem assinatura digital, então o SmartScreen pode avisar na primeira vez: "Mais informações" → "Executar assim mesmo". Se preferir, [compile você mesmo](#compilar).
 2. Baixe o driver no [site da NVIDIA](https://www.nvidia.com/pt-br/drivers/). Tanto faz a versão desktop ou notebook: hoje o pacote é praticamente o mesmo.
 3. Abra o app. Ele pede permissão de administrador, porque precisa mexer nos certificados do Windows.
 4. Confira se a placa foi detectada, escolha o `.exe` do driver e clique em **Avançar**.
